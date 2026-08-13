@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SBM Twerk Party 🍑🔥</title>
+  <meta name="description" content="Naciśnij dowolny przycisk i zobacz szalony SBM Twerk w akcji!">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Outfit:wght@400;700;900&family=Righteous&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Screen 1: Initial dark minimal landing state -->
+  <div id="landing-screen" class="landing-screen">
+    <div class="landing-content">
+      <h1 class="landing-title">KLIKNIJ DOWOLNY PRZYCISK</h1>
+      <p class="landing-subtitle">lub dotknij ekranu 🔊</p>
+      <div class="sound-badge">Włącz dźwięk dla pełnego efektu! 🍑</div>
+    </div>
+  </div>
+
+  <!-- Screen 2: Main Chaos Twerk Experience -->
+  <main id="party-screen" class="party-screen hidden">
+    <!-- Dynamic Disco Lights Canvas & Laser Layer -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Floating Laser Beams Container -->
+    <div class="lasers-container" id="lasers-container"></div>
+
+    <!-- Big Center Title Banner -->
+    <header class="party-header">
+      <h1 class="sbm-title" id="sbm-title">
+        <span class="word-sbm">SBM</span>
+        <span class="word-twerk">TWERK</span>
+        <span class="emoji-bounce">🍑</span>
+      </h1>
+      <p class="beat-status" id="beat-status">🔥 MEGA BOUNCE ACTIVE 🔥</p>
+    </header>
+
+    <!-- Stage area where twerking characters perform -->
+    <section class="stage" id="stage">
+      <!-- Main Twerking SVG Avatar 1 -->
+      <div class="twerker-wrapper main-twerker" id="main-twerker">
+        <div class="twerker-character avatar-cyber">
+          <div class="twerker-head">
+            <span class="glasses">🕶️</span>
+            <span class="face-emoji">🤪</span>
+          </div>
+          <div class="twerker-torso">
+            <div class="twerker-arm arm-left">💪</div>
+            <div class="twerker-arm arm-right">🤙</div>
+          </div>
+          <!-- Twerking Booty / Hips element with heavy vibration animation -->
+          <div class="twerker-butt-zone">
+            <div class="butt-left 🍑">🍑</div>
+            <div class="butt-right 🍑">🍑</div>
+          </div>
+          <div class="twerker-legs">
+            <div class="leg leg-left"></div>
+            <div class="leg leg-right"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive HUD Controls -->
+    <div class="hud-controls">
+      <div class="hud-panel">
+        <button id="btn-spawn" class="hud-btn btn-spawn">
+          ➕ DODAJ TWERKERA <span class="badge" id="twerker-count">1</span>
+        </button>
+        <button id="btn-airhorn" class="hud-btn btn-sound">
+          🎺 AIRHORN!
+        </button>
+        <button id="btn-drop" class="hud-btn btn-drop">
+          💣 BASS DROP
+        </button>
+        <button id="btn-rain" class="hud-btn btn-rain">
+          🌧️ DESZCZ 🍑
+        </button>
+        <button id="btn-chaos" class="hud-btn btn-chaos">
+          ⚡ HYPER CHAOS
+        </button>
+      </div>
+
+      <!-- Speed / BPM Controller -->
+      <div class="speed-control">
+        <label for="speed-range">PRĘDKOŚĆ TWERKU: <span id="speed-val">100%</span></label>
+        <input type="range" id="speed-range" min="50" max="300" value="100">
+      </div>
+    </div>
+
+    <!-- Click floating feedback overlay -->
+    <div id="click-effects-layer" class="click-effects-layer"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
